@@ -1,0 +1,81 @@
+id,name,countries,length,discharge,nome_riga_1,offset_1,nome_riga_2,offset_2,paesi_popup,larghezza_popup,altezza_popup
+51,Godavari,India,1465,3085,Godavari,25.0,,0.0,India,126,47
+62,Ebro,Spain,910,426,Ebro,13.0,,0.0,Spain,126,47
+18,Volga,Russia,3645,8060,Volga,16.0,,0.0,Russia,126,47
+91,Kuskokwim,United States,1165,1600,Kuskokwim,31.0,,0.0,United States,126,47
+24,São Francisco,Brazil,3150,2850,São,11.0,Francisco,26.5,Brazil,126,47
+58,Fraser,Canada,1375,348,Fraser,17.5,,0.0,Canada,126,47
+30,Danube,"Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Bulgaria, Romania, Moldova, Ukraine",2860,6450,Danube,22.0,,0.0,"Germany, Austria, Slovakia, Hungary, Croatia,
+Serbia, Bulgaria, Romania, Moldova, Ukraine",275,62
+59,Orinoco,"Venezuela, Colombia",2140,33000,Orinoco,21.5,,0.0,"Venezuela, Colombia",144,47
+77,Sanaga,Cameroon,918,1925,Sanaga,21.5,,0.0,Cameroon,126,47
+40,Loire,France,1020,802,Loire,14.0,,0.0,France,126,47
+15,Brahmaputra,"China, India, Bangladesh",3960,19800,Brahmaputra,35.5,,0.0,"China, India, Bangladesh",164,47
+90,Trombetas,Brazil,1300,4055,Trombetas,29.0,,0.0,Brazil,126,47
+42,Ural,"Russia, Kazakhstan",2428,400,Ural,11.5,,0.0,"Russia, Kazakhstan",134,47
+46,Seine,France,777,470,Seine,16.0,,0.0,France,126,47
+6,Yellow River,China,5464,2110,Yellow River,34.49,,0.0,China,126,47
+85,Tigris,"Turkey, Iraq, Syria",1850,1200,Tigris,15.0,,0.0,"Turkey, Iraq, Syria",126,47
+54,Limpopo,"Botswana, South Africa, Zimbabwe, Mozambique",1800,170,Limpopo,24.0,,0.0,"Botswana, South Africa, Zimbabwe,
+Mozambique",218,62
+87,Liard,Canada,1115,3513,Liard,14.0,,0.0,Canada,126,47
+75,Khatanga,Russia,2278,4100,Khatanga,26.5,,0.0,Russia,126,47
+44,Sepik,"Papua New Guinea, Indonesia",1126,101,Sepik,15.5,,0.0,"Papua New Guinea, Indonesia",193,47
+23,Indus,"Pakistan, India, China, Afghanistan",3180,6000,Indus,15.0,,0.0,"Pakistan, India, China, Afghanistan",216,47
+53,Po,Italy,652,1500,Po,7.5,,0.0,Italy,126,47
+70,Vistula,Poland,1047,1080,Vistula,18.5,,0.0,Poland,126,47
+34,Dnieper,"Russia, Belarus, Ukraine",2285,1670,Dnieper,22.0,,0.0,"Russia, Belarus, Ukraine",161,47
+79,Mahanadi,India,858,2100,Mahanadi,27.5,,0.0,India,126,47
+3,Yangtze,China,6300,31900,Yangtze,22.5,,0.0,China,126,47
+81,Rio Negro,"Brazil, Colombia, Venezuela",2250,29060,Rio Negro,28.0,,0.0,"Brazil, Colombia, Venezuela",181,47
+11,Lena,Russia,4400,16400,Lena,14.0,,0.0,Russia,126,47
+96,Arkansas,United States,2349,800,Arkansas,25.5,,0.0,United States,126,47
+83,Desna,"Russia, Ukraine",1130,360,Desna,18.0,,0.0,"Russia, Ukraine",126,47
+71,Neva,Russia,74,2490,Neva,14.5,,0.0,Russia,126,47
+20,Purús,"Brazil, Peru",3379,8400,Purús,16.0,,0.0,"Brazil, Peru",126,47
+65,Neman,"Belarus, Lithuania, Russia",937,678,Neman,20.0,,0.0,"Belarus, Lithuania, Russia",169,47
+76,Xingu,Brazil,1980,9600,Xingu,16.0,,0.0,Brazil,126,47
+48,Irrawaddy,Myanmar,2170,13159,Irrawaddy,27.0,,0.0,Myanmar,126,47
+22,Yukon,"United States, Canada",3190,6430,Yukon,17.5,,0.0,"United States, Canada",149,47
+26,Salween,"China, Myanmar, Thailand",2990,16300,Salween,24.0,,0.0,"China, Myanmar, Thailand",170,47
+12,Mekong,"China, Myanmar, Laos, Thailand, Cambodia, Vietnam",4350,16000,Mekong,22.0,,0.0,"China, Myanmar, Laos, Thailand, Cambodia,
+Vietnam",269,62
+93,Barito,Indonesia,900,800,Barito,16.0,,0.0,Indonesia,126,47
+29,Lower Tunguska,Russia,2989,4780,Lower,17.0,Tunguska,27.0,Russia,126,47
+95,Teles Pires,Brazil,1370,5300,Teles Pires,30.49,,0.0,Brazil,126,47
+64,Drava,"Italy, Austria, Slovenia, Hungary, Croatia",725,580,Drava,16.5,,0.0,"Italy, Austria, Slovenia, Hungary, Croatia",245,47
+60,Red River,"China, Vietnam",1360,1250,Red River,27.5,,0.0,"China, Vietnam",126,47
+84,Pechora,Russia,1809,4040,Pechora,23.0,,0.0,Russia,126,47
+39,Colorado,"United States, Mexico",2330,642,Colorado,25.5,,0.0,"United States, Mexico",144,47
+86,Aras,"Turkey, Armenia, Iran, Azerbaijan",1072,285,Aras,12.5,,0.0,"Turkey, Armenia, Iran, Azerbaijan",207,47
+49,Shinano,Japan,367,546,Shinano,23.0,,0.0,Japan,126,47
+14,Niger,"Nigeria, Mali, Niger, Algeria, Guinea, Cameroon, Benin, Burkina Faso, Chad, Côte d'Ivoire",4180,6000,Niger,15.0,,0.0,"Nigeria, Mali, Niger, Algeria, Guinea,
+Cameroon, Benin, Burkina Faso, Chad,
+Côte d'Ivoire",239,77
+32,Zambezi,"Zambia, Angola, Namibia, Botswana, Zimbabwe, Mozambique, Malawi, Tanzania",2734,4900,Zambezi,23.5,,0.0,"Zambia, Angola, Namibia, Botswana,
+Zimbabwe, Mozambique, Malawi, Tanzania",262,62
+45,Tapajós,Brazil,2100,12849,Tapajós,21.99,,0.0,Brazil,126,47
+88,Vychegda,Russia,1130,1795,Vychegda,27.5,,0.0,Russia,126,47
+37,Vilyuy,Russia,2646,1350,Vilyuy,16.5,,0.0,Russia,126,47
+57,Rhine,"Switzerland, Liechtenstein, Austria, Germany, France, Netherlands",1233,2900,Rhine,16.5,,0.0,"Switzerland, Liechtenstein, Austria, Germany,
+France, Netherlands",272,62
+82,Sutlej,"China, India, Pakistan",1450,500,Sutlej,15.5,,0.0,"China, India, Pakistan",145,47
+69,Seversky Donets,"Russia, Ukraine",1053,160,Seversky,25.0,Donets,19.5,"Russia, Ukraine",126,47
+55,Dniester,"Ukraine, Moldova",1352,310,Dniester,23.0,,0.0,"Ukraine, Moldova",126,47
+63,Meuse,"France, Belgium, Netherlands",925,357,Meuse,18.5,,0.0,"France, Belgium, Netherlands",188,47
+33,Amu Darya,"Tajikistan, Uzbekistan, Afghanistan, Turkmenistan",2620,2560,Amu Darya,30.5,,0.0,"Tajikistan, Uzbekistan, Afghanistan,
+Turkmenistan",219,62
+52,Beni,Bolivia,1580,14130,Beni,12.5,,0.0,Bolivia,126,47
+78,Liao,China,1345,500,Liao,12.0,,0.0,China,126,47
+61,Tagus,"Spain, Portugal",1007,430,Tagus,16.99,,0.0,"Spain, Portugal",126,47
+67,Guaporé,"Brazil, Bolivia",1750,35000,Guaporé,24.0,,0.0,"Brazil, Bolivia",126,47
+35,Ganges,"India, Nepal, Bangladesh, China",2525,16000,Ganges,21.5,,0.0,"India, Nepal, Bangladesh, China",203,47
+28,Rio Grande,"United States, Mexico",3057,160,Rio Grande,31.5,,0.0,"United States, Mexico",144,47
+38,Kolyma,Russia,2513,3910,Kolyma,20.5,,0.0,Russia,126,47
+73,Churchill,Canada,1690,529,Churchill,24.5,,0.0,Canada,126,47
+74,Mures,"Romania, Hungary",768,185,Mures,17.0,,0.0,"Romania, Hungary",129,47
+31,Chishui,China,2860,3800,Chishui,21.0,,0.0,China,126,47
+47,Douro,"Spain, Portugal",897,423,Douro,17.0,,0.0,"Spain, Portugal",126,47
+41,Uruguay,"Brazil, Uruguay, Argentina",1838,4900,Uruguay,23.5,,0.0,"Brazil, Uruguay, Argentina",169,47
+50,Magdalena,Colombia,1550,7150,Magdalena,31.0,,0.0,Colombia,126,47
+66,Han,China,1416,2417,Han,11.5,,0.0,China,126,47
